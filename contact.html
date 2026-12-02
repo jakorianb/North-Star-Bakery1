@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact and pre-order requests | North Star Bakery</title>
+<link href="styles.css" rel="stylesheet"/></head>
+<body class="contact">
+<header>
+<img alt="North Star Bakery logo with a loaf and wheat design" src="media/bakery-logo_c.png" width="160"/>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="about.html">About</a></li>
+<li><a aria-current="page" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>Contact and pre-order requests</h1>
+<div class="sections"><section>
+<h2>Request a pickup or ask a question</h2>
+<p>Required fields are marked (required). Requests are not confirmed
+        orders. This demonstration form does not send requests.</p>
+<form action="contact.html" method="post">
+<fieldset>
+<legend>Your contact information</legend>
+<p><label for="name">Name (required)</label>
+<input autocomplete="name" id="name" maxlength="100" name="name" required="" type="text"/></p>
+<p><label for="email">Email (required)</label>
+<input autocomplete="email" id="email" name="email" required="" type="email"/></p>
+</fieldset>
+<fieldset>
+<legend>Request details</legend>
+<p><label for="request">Request type (required)</label>
+<select id="request" name="request" required="">
+<option value="">Choose a request type</option>
+<option value="preorder">Pre-order</option>
+<option value="question">General question</option>
+<option value="event">Event inquiry</option>
+</select></p>
+<p><label for="pickup">Pickup date (for pre-orders)</label>
+<input id="pickup" name="pickup" type="date"/></p>
+<p><label for="details">Item details or question (required)</label>
+<textarea cols="30" id="details" maxlength="1000" name="details" required="" rows="4"></textarea></p>
+<p><label for="allergies">Allergy notes (optional)</label>
+<textarea cols="30" id="allergies" maxlength="500" name="allergies" rows="3"></textarea></p>
+<p>Please discuss allergy concerns with our team before ordering.</p>
+</fieldset>
+<button type="submit">Submit request</button>
+</form>
+</section><section>
+<h2>Location and hours</h2>
+<address>123 Main Street, Omaha, NE (sample location)</address>
+<p>Tuesday–Saturday: 7 a.m.–3 p.m.; Sunday: 8 a.m.–noon.
+        Closed Monday (sample hours).</p>
+</section></div>
+
+</main>
+<footer>
+<p>North Star Bakery | Handmade for our community</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+/* North Star Bakery: shared, mobile-first design */
+:root {
+  --cream: #FFF8ED;
+  --espresso: #38251C;
+  --terracotta: #934B32;
+  --wheat: #EBD8BD;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--espresso); font: 1rem/1.65 Arial, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+header { background: var(--wheat); padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+header img { width: 140px; height: auto; }
+nav ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+nav a { display: block; padding: .65rem .85rem; border-radius: .4rem; font-weight: bold; color: var(--espresso); text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { background: var(--terracotta); color: var(--cream); }
+main { width: min(100%, 70rem); margin: 0 auto; padding: 1.5rem 1rem 3rem; flex: 1; }
+h1, h2, h3 { font-family: Georgia, serif; line-height: 1.25; margin: 0 0 .75rem; }
+h1 { font-size: clamp(2rem, 4vw, 3.2rem); }
+h2 { font-size: 1.55rem; } h3 { font-size: 1.2rem; }
+p { margin: 0 0 1rem; } p:last-child { margin-bottom: 0; }
+main > p { max-width: 68ch; margin-bottom: 1rem; }
+a { color: var(--terracotta); text-underline-offset: .2em; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--espresso); outline-offset: 3px; }
+.sections { display: flex; flex-direction: column; gap: 1.25rem; margin: 1.5rem 0; }
+section { background: var(--wheat); border-radius: .75rem; padding: 1.25rem; min-width: 0; }
+section a { color: var(--espresso); font-weight: bold; }
+img { max-width: 100%; height: auto; display: block; }
+main img { border-radius: .5rem; margin-bottom: 1rem; }
+picture { display: block; } picture img { width: 100%; max-height: 24rem; object-fit: cover; }
+figure { margin: 1.25rem 0 0; padding: 1rem; background: var(--cream); border-radius: .5rem; }
+figcaption { font-size: .95rem; }
+audio { width: 100%; max-width: 28rem; margin-bottom: 1rem; }
+form { max-width: 42rem; } fieldset { min-width: 0; border: 1px solid var(--espresso); border-radius: .5rem; padding: 1rem; margin: 0 0 1rem; }
+legend, label { font-weight: bold; } label { display: block; margin-bottom: .35rem; }
+input, select, textarea { display: block; width: 100%; min-width: 0; padding: .7rem; border: 1px solid var(--espresso); border-radius: .35rem; background: var(--cream); color: var(--espresso); font: inherit; }
+textarea { resize: vertical; } button, .cta { display: inline-block; background: var(--terracotta); color: var(--cream); padding: .75rem 1.1rem; border: 0; border-radius: .4rem; font: bold 1rem/1.5 Arial, sans-serif; cursor: pointer; }
+button:hover, .cta:hover { background: var(--espresso); }
+footer { background: var(--espresso); color: var(--cream); text-align: center; padding: 1.25rem; }
+@media (min-width: 48em) {
+  header { flex-direction: row; justify-content: space-between; padding: 1rem max(2rem, calc((100% - 66rem)/2)); }
+  main { padding: 2.5rem 2rem 4rem; }
+  .sections { flex-direction: row; flex-wrap: wrap; align-items: stretch; gap: 1.5rem; }
+  .sections > section { flex: 1 1 calc(50% - 1.5rem); padding: 1.75rem; }
+  .home .sections > section:nth-child(2), .products .sections > section:first-child { flex-basis: 100%; }
+  .contact .sections > section:first-child { flex: 2 1 55%; }
+  .contact .sections > section:last-child { flex: 1 1 30%; }
+}
